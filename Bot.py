@@ -1,10 +1,4 @@
-# EC.LOL — Full app v4.9
-# Frida removed. grim.Token.json download fixed for VR/APK.
-# v4.9: SECRET_KEY persistence warning + /debug-session admin cmd.
-#       OAuth state made more robust (survives cold-start if SECRET_KEY set).
-#       v4.8 changes preserved: /stock admin-only, /remove-link per-guild toggle,
-#       all command/component/modal replies forced ephemeral, admin commands hidden
-#       from regular members via default_member_permissions.
+
 import os,json,time,base64,threading,secrets,re,hashlib,hmac,requests,random,csv,io,math,statistics
 from collections import deque,Counter
 from functools import wraps
